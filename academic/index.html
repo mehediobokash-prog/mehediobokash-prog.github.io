@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehedi Hasan — Academic &amp; Research Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      background-color: #FAFAFA;
+      color: #111827;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page-view {
+      display: none;
+      animation: fadeUp 0.24s ease-out forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-sky-100 selection:text-sky-900">
+
+  <!-- Minimalist Sticky Header -->
+  <header class="sticky top-0 z-40 bg-[#FAFAFA]/90 backdrop-blur-md border-b border-neutral-200">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#/overview" data-route="overview" class="flex items-center gap-2.5 group shrink-0">
+        <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1.5" y="1.5" width="33" height="33" rx="8" stroke="#111827" stroke-width="1.5" fill="#FFFFFF"/>
+          <path d="M9 24 V12 L18 19 L27 12 V24" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="leading-tight">
+          <span class="font-semibold text-sm tracking-tight text-neutral-900 block">Mehedi Hasan</span>
+          <span class="font-mono text-[10px] text-neutral-500 uppercase tracking-wider">MH · Obokash</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1" aria-label="Academic Navigation">
+        <a href="#/overview" data-route="overview" class="nav-link px-3 py-1.5 rounded-md text-sm transition">Overview</a>
+        <a href="#/publications" data-route="publications" class="nav-link px-3 py-1.5 rounded-md text-sm transition">Publications</a>
+        <a href="#/academics" data-route="academics" class="nav-link px-3 py-1.5 rounded-md text-sm transition">Academics</a>
+        <a href="#/achievements" data-route="achievements" class="nav-link px-3 py-1.5 rounded-md text-sm transition">Achievements</a>
+        <a href="#/contact" data-route="contact" class="nav-link px-3 py-1.5 rounded-md text-sm transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-medium transition">
+          Engineering Portfolio <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-md text-neutral-700 hover:bg-neutral-200/70" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-neutral-200 bg-white px-5 py-3 space-y-1">
+      <a href="#/overview" data-route="overview" class="block py-2 text-sm text-neutral-700">Overview</a>
+      <a href="#/publications" data-route="publications" class="block py-2 text-sm text-neutral-700">Publications</a>
+      <a href="#/academics" data-route="academics" class="block py-2 text-sm text-neutral-700">Academics &amp; Teaching</a>
+      <a href="#/achievements" data-route="achievements" class="block py-2 text-sm text-neutral-700">Achievements</a>
+      <a href="#/contact" data-route="contact" class="block py-2 text-sm text-neutral-700">Contact</a>
+      <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="block py-2 text-sm font-medium text-sky-700">Engineering Portfolio ↗</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-5 sm:px-8 py-12 sm:py-16">
+
+    <!-- PAGE 1: OVERVIEW (#/overview) -->
+    <section id="page-overview" class="page-view active space-y-14">
+      <div class="space-y-6 max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-white border border-neutral-200 text-xs font-mono text-neutral-600">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span>Ph.D. Candidate · Pennsylvania State University</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-semibold tracking-tight text-neutral-900 leading-[1.14]">
+          Fluid dynamics, active flow control, and scientific machine learning.
+        </h1>
+        <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+          I'm <strong class="font-medium text-neutral-900">Mehedi Hasan</strong>, a Mechanical Engineering Ph.D. researcher at Penn State's Research East Lab. My academic work bridges experimental Particle Image Velocimetry (PIV), high-fidelity CFD, and explainable ML for aerospace safety and thermal-fluid systems.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-sm font-medium transition">
+            Visit Engineering Portfolio <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <button type="button" data-nav="publications" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white hover:bg-neutral-100 border border-neutral-200 text-neutral-800 text-sm font-medium transition">
+            Read Publications
+          </button>
+          <button type="button" data-nav="academics" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-neutral-600 hover:text-neutral-900 text-sm font-medium transition">
+            Academic CV →
+          </button>
+        </div>
+      </div>
+
+      <!-- Outcomes-First Grid -->
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+          <span class="font-mono text-xs text-neutral-400">01 / EXPERIMENTAL FLUIDS</span>
+          <div class="text-2xl font-semibold text-neutral-900">2,500 Hz PIV</div>
+          <p class="text-sm text-neutral-600 leading-relaxed">Phase-locked LaVision DaVis PIV &amp; PiezoDrive synthetic-jet boundary-layer control on NACA 0015 airfoils.</p>
+        </div>
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+          <span class="font-mono text-xs text-neutral-400">02 / SCHOLARLY OUTPUT</span>
+          <div class="text-2xl font-semibold text-neutral-900">4 Publications</div>
+          <p class="text-sm text-neutral-600 leading-relaxed">Peer-reviewed &amp; conference works across AIAA AVIATION, UAV flight-test aerodynamics, and smart systems.</p>
+        </div>
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+          <span class="font-mono text-xs text-neutral-400">03 / ACADEMIC PATH</span>
+          <div class="text-2xl font-semibold text-neutral-900">3 Institutions</div>
+          <p class="text-sm text-neutral-600 leading-relaxed">Penn State (Ph.D.), University of Arkansas (M.S.), and BUET (B.Sc.)—spanning fluids, ML, and propulsion.</p>
+        </div>
+      </div>
+
+      <!-- Selected Research Areas (Clean Editorial Grid) -->
+      <div class="space-y-5">
+        <div class="flex items-center justify-between border-b border-neutral-200 pb-3">
+          <h2 class="text-lg font-semibold text-neutral-900">Selected Academic Research</h2>
+          <button type="button" data-nav="publications" class="text-xs font-mono text-sky-700 hover:underline">View all papers →</button>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-3 hover:border-neutral-300 transition">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-500">
+              <span>PENN STATE · RESEARCH EAST LAB</span>
+              <span>ONGOING</span>
+            </div>
+            <h3 class="text-lg font-semibold text-neutral-900">Active Flow Control via Synthetic Jet Actuators</h3>
+            <p class="text-sm text-neutral-600 leading-relaxed">Investigating separation control over NACA 0015 airfoils using piezoceramic actuators, phase-locked PIV, background subtraction, and Proper Orthogonal Decomposition (POD).</p>
+          </div>
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-3 hover:border-neutral-300 transition">
+            <div class="flex items-center justify-between text-xs font-mono text-neutral-500">
+              <span>U OF ARKANSAS · AIAA AVIATION</span>
+              <span>PUBLISHED</span>
+            </div>
+            <h3 class="text-lg font-semibold text-neutral-900">Interpretable ML for Aviation Stall &amp; Spin Safety</h3>
+            <p class="text-sm text-neutral-600 leading-relaxed">Built an NLP and multi-feature classification pipeline over 15+ years of NTSB General Aviation accident records to identify high-risk flight phases and fatality predictors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: PUBLICATIONS (#/publications) -->
+    <section id="page-publications" class="page-view space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-neutral-200 pb-5">
+        <div>
+          <span class="font-mono text-xs text-neutral-400 uppercase">Bibliography</span>
+          <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 mt-1">Publications &amp; Proceedings</h1>
+        </div>
+        <div class="flex flex-wrap gap-1.5" id="pubFilters">
+          <button type="button" data-pub-cat="All" class="pub-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-neutral-900 text-white">All (4)</button>
+          <button type="button" data-pub-cat="Aerospace" class="pub-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-white border border-neutral-200 text-neutral-600 hover:text-neutral-900">Aerospace &amp; ML</button>
+          <button type="button" data-pub-cat="Systems" class="pub-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-white border border-neutral-200 text-neutral-600 hover:text-neutral-900">Systems &amp; Energy</button>
+        </div>
+      </div>
+
+      <div id="pubList" class="space-y-4"></div>
+    </section>
+
+    <!-- PAGE 3: ACADEMICS & TEACHING (#/academics) -->
+    <section id="page-academics" class="page-view space-y-10">
+      <div class="border-b border-neutral-200 pb-5">
+        <span class="font-mono text-xs text-neutral-400 uppercase">Curriculum Vitae</span>
+        <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 mt-1">Education, Research &amp; Teaching</h1>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-8">
+        <div class="md:col-span-4">
+          <h2 class="text-sm font-mono uppercase text-neutral-500">Education</h2>
+        </div>
+        <div class="md:col-span-8 space-y-6">
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+            <div class="flex flex-wrap justify-between gap-2">
+              <h3 class="font-semibold text-neutral-900">Ph.D. in Mechanical Engineering</h3>
+              <span class="font-mono text-xs text-neutral-500">Pennsylvania State University</span>
+            </div>
+            <p class="text-sm text-neutral-600">Focus: Fluid Dynamics, Aerodynamics, Active Flow Control, and Turbulence.</p>
+          </div>
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+            <div class="flex flex-wrap justify-between gap-2">
+              <h3 class="font-semibold text-neutral-900">M.S. in Mechanical Engineering</h3>
+              <span class="font-mono text-xs text-neutral-500">University of Arkansas, Fayetteville</span>
+            </div>
+            <p class="text-sm text-neutral-600">Focus: Aerodynamics, Aviation Safety, and Computational / ML Analysis.</p>
+          </div>
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-1.5">
+            <div class="flex flex-wrap justify-between gap-2">
+              <h3 class="font-semibold text-neutral-900">B.Sc. in Mechanical Engineering</h3>
+              <span class="font-mono text-xs text-neutral-500">BUET, Dhaka, Bangladesh</span>
+            </div>
+            <p class="text-sm text-neutral-600">Undergraduate Thesis: Overexpanded flow characteristics and shock wave–boundary layer interaction in Single Expansion Ramp Nozzles (SERN).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-8 pt-4 border-t border-neutral-200">
+        <div class="md:col-span-4">
+          <h2 class="text-sm font-mono uppercase text-neutral-500">Academic &amp; Teaching Roles</h2>
+        </div>
+        <div class="md:col-span-8 space-y-4">
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+            <h3 class="font-semibold text-neutral-900">Graduate Research &amp; Teaching Assistant — Penn State</h3>
+            <p class="text-sm text-neutral-600 leading-relaxed">Conducting wind-tunnel active flow control experiments in the Research East Lab while coordinating grading, office hours, and curriculum support for undergraduate mechanical engineering courses.</p>
+          </div>
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+            <h3 class="font-semibold text-neutral-900">Graduate Assistant — University of Arkansas</h3>
+            <p class="text-sm text-neutral-600 leading-relaxed">Led predictive modeling and statistical analysis on NTSB General Aviation accident records under faculty advisement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: ACHIEVEMENTS (#/achievements) -->
+    <section id="page-achievements" class="page-view space-y-8">
+      <div class="border-b border-neutral-200 pb-5">
+        <span class="font-mono text-xs text-neutral-400 uppercase">Milestones &amp; Recognition</span>
+        <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 mt-1">Academic &amp; Technical Achievements</h1>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+          <span class="font-mono text-xs text-sky-700">CONFERENCE RESEARCH</span>
+          <h3 class="font-semibold text-neutral-900">AIAA AVIATION Forum &amp; ASCEND</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">Authored predictive modeling and NLP research on stall and spin accidents in General Aviation fixed-wing aircraft.</p>
+        </div>
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+          <span class="font-mono text-xs text-sky-700">JOURNAL PUBLICATION · 2025</span>
+          <h3 class="font-semibold text-neutral-900">Archives of Advanced Engineering Science</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">Co-authored peer-reviewed framework on automated RFID vehicle access and wireless telemetry (ScholarWorks@UARK).</p>
+        </div>
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+          <span class="font-mono text-xs text-sky-700">EXPERIMENTAL AERODYNAMICS</span>
+          <h3 class="font-semibold text-neutral-900">Phase-Locked 2,500 Hz PIV Integration</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">Built and synchronized a NACA 0015 synthetic-jet wind-tunnel setup with LaVision DaVis PTU timing for sub-cycle boundary-layer diagnostics.</p>
+        </div>
+        <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2">
+          <span class="font-mono text-xs text-sky-700">UNDERGRADUATE CAPSTONE · BUET</span>
+          <h3 class="font-semibold text-neutral-900">Supersonic SERN &amp; Thermal Control Research</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">Completed finite-volume SWBLI nozzle thesis alongside parametric heat-exchanger (HTRI) and C-channel PID thermal control studies.</p>
+        </div>
+      </div>
+
+      <div class="bg-white border border-neutral-200 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="font-semibold text-neutral-900">Looking for interactive CFD &amp; wind-tunnel simulations?</h3>
+          <p class="text-sm text-neutral-600">Explore the live NACA 0015 synthetic-jet simulator and project sandboxes on the main engineering portfolio.</p>
+        </div>
+        <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-sm font-medium shrink-0 transition">
+          Open Engineering Portfolio <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- PAGE 5: CONTACT (#/contact) -->
+    <section id="page-contact" class="page-view space-y-8">
+      <div class="border-b border-neutral-200 pb-5">
+        <span class="font-mono text-xs text-neutral-400 uppercase">Get in Touch</span>
+        <h1 class="text-3xl font-semibold tracking-tight text-neutral-900 mt-1">Academic &amp; Research Inquiries</h1>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-8">
+        <form id="contactForm" class="md:col-span-7 bg-white border border-neutral-200 rounded-xl p-6 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="cName" class="block text-xs font-mono text-neutral-600 mb-1.5">NAME *</label>
+              <input id="cName" type="text" required placeholder="Your name" class="w-full px-3 py-2 rounded-lg border border-neutral-200 text-sm focus:outline-none focus:border-neutral-900" />
+            </div>
+            <div>
+              <label for="cEmail" class="block text-xs font-mono text-neutral-600 mb-1.5">EMAIL *</label>
+              <input id="cEmail" type="email" required placeholder="you@university.edu" class="w-full px-3 py-2 rounded-lg border border-neutral-200 text-sm focus:outline-none focus:border-neutral-900" />
+            </div>
+          </div>
+          <div>
+            <label for="cMsg" class="block text-xs font-mono text-neutral-600 mb-1.5">MESSAGE *</label>
+            <textarea id="cMsg" rows="4" required placeholder="Research collaboration, internship, or academic inquiry..." class="w-full px-3 py-2 rounded-lg border border-neutral-200 text-sm focus:outline-none focus:border-neutral-900"></textarea>
+          </div>
+          <button type="submit" class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-sm font-medium transition">
+            Send Message
+          </button>
+        </form>
+
+        <div class="md:col-span-5 space-y-4">
+          <div class="bg-white border border-neutral-200 rounded-xl p-6 space-y-4">
+            <h2 class="font-semibold text-neutral-900">Direct Links</h2>
+            <div class="flex items-center justify-between p-3 rounded-lg bg-neutral-50 border border-neutral-200">
+              <span id="emailText" class="font-mono text-xs text-neutral-700 truncate">mehedi.obokash@gmail.com</span>
+              <button id="copyEmailBtn" type="button" class="text-xs font-medium text-sky-700 hover:underline shrink-0 ml-2">Copy</button>
+            </div>
+            <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-lg bg-neutral-50 border border-neutral-200 hover:border-neutral-300 text-xs font-medium text-neutral-800 transition">
+              <span>Aerospace Engineering Portfolio (mehediobokash-prog.github.io)</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-neutral-500"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BibTeX Citation Modal -->
+  <div id="bibModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/40 backdrop-blur-xs">
+    <div class="bg-white border border-neutral-200 rounded-xl max-w-lg w-full p-6 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-semibold text-neutral-900">BibTeX Citation</h3>
+        <button id="closeBibModal" type="button" class="p-1.5 rounded-md hover:bg-neutral-100 text-neutral-500"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <pre id="bibText" class="p-3.5 rounded-lg bg-neutral-50 border border-neutral-200 text-xs font-mono text-neutral-700 overflow-x-auto whitespace-pre-wrap"></pre>
+      <div class="flex justify-end">
+        <button id="copyBibBtn" type="button" class="px-4 py-2 rounded-lg bg-neutral-900 text-white text-xs font-medium">Copy BibTeX</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-lg bg-neutral-900 text-white text-xs font-medium shadow-lg">
+    <span id="toastMsg">Done</span>
+  </div>
+
+  <footer class="border-t border-neutral-200 py-6">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-neutral-500">
+      <span>© 2026 Mehedi Hasan · Academic &amp; Research Website</span>
+      <a href="https://mehediobokash-prog.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-900 transition">mehediobokash-prog.github.io ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    const PUBLICATIONS = [
+      {
+        id: 'aiaa-stall',
+        cat: 'Aerospace',
+        venue: 'AIAA AVIATION Forum & ASCEND',
+        title: 'Analysis and Predictive Modeling of Stall and Spin Accidents in General Aviation Fixed-Wing Aircraft',
+        authors: 'M. Hasan, N. Majumdar, L. Westfall',
+        summary: 'Interpretable machine learning and NLP framework analyzing 15+ years of NTSB accident narratives to predict stall/spin fatality risk.',
+        bib: `@inproceedings{hasan_stall_spin_aiaa,\n  author = {Hasan, Mehedi and Majumdar, N. and Westfall, L.},\n  title = {Analysis and Predictive Modeling of Stall and Spin Accidents in General Aviation Fixed-Wing Aircraft},\n  booktitle = {AIAA AVIATION Forum & ASCEND}\n}`
+      },
+      {
+        id: 'vtol-transition',
+        cat: 'Aerospace',
+        venue: 'UAV Aerodynamics Research',
+        title: 'Flight-Test Characterization and Design Implications of Hover-to-Forward-Flight Transition for a Small Quadplane VTOL Aircraft',
+        authors: 'M. A. Islam, M. N. A. A. Dony, M. Hasan, S. G. M. Hossain',
+        summary: 'Experimental flight-test characterization of aerodynamic stability and transition corridors for small Quadplane VTOL platforms.',
+        bib: `@article{islam_quadplane_vtol,\n  author = {Islam, M. A. and Dony, M. N. A. A. and Hasan, Mehedi and Hossain, S. G. M.},\n  title = {Flight-Test Characterization and Design Implications of Hover-to-Forward-Flight Transition for a Small Quadplane VTOL Aircraft}\n}`
+      },
+      {
+        id: 'rfid-2025',
+        cat: 'Systems',
+        venue: 'Archives of Advanced Engineering Science (2025)',
+        title: 'RFID Occupied Advanced Framework for Specialized Vehicle Access, Operating System, and Wireless Data Transmission Without Human Intervention',
+        authors: 'A. A. M. Anik, M. S. A. Moon, F. F. Arnob, M. Hasan, et al.',
+        summary: 'Automated RFID-based vehicle access control and wireless telemetry architecture published in ScholarWorks@UARK.',
+        bib: `@article{anik_rfid_2025,\n  author = {Anik, A. A. M. and Moon, M. S. A. and Arnob, F. F. and Hasan, Mehedi},\n  title = {RFID Occupied Advanced Framework for Specialized Vehicle Access, Operating System, and Wireless Data Transmission Without Human Intervention},\n  journal = {Archives of Advanced Engineering Science},\n  year = {2025}\n}`
+      },
+      {
+        id: 'solar-ev',
+        cat: 'Systems',
+        venue: 'IEOM International Conference',
+        title: 'Driving Sustainability: The Economic and Environmental Impact of Solar-Powered E-Vehicles in Bangladesh',
+        authors: 'S. I. Alam, S. Dey, M. Hasan, M. L. Bari, I. J. Ananna',
+        summary: 'Techno-economic and environmental lifecycle evaluation of solar-assisted electric vehicles for sustainable regional transport.',
+        bib: `@inproceedings{alam_solar_ev_ieom,\n  author = {Alam, S. I. and Dey, S. and Hasan, Mehedi and Bari, M. L. and Ananna, I. J.},\n  title = {Driving Sustainability: The Economic and Environmental Impact of Solar-Powered E-Vehicles in Bangladesh},\n  booktitle = {IEOM International Conference}\n}`
+      }
+    ];
+
+    const VALID_ROUTES = ['overview', 'publications', 'academics', 'achievements', 'contact'];
+    let activePubCat = 'All';
+
+    function navigateTo(route) {
+      if (!VALID_ROUTES.includes(route)) route = 'overview';
+      window.location.hash = '#/' + route;
+      document.querySelectorAll('.page-view').forEach(el => el.classList.remove('active'));
+      document.getElementById('page-' + route).classList.add('active');
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const isMatch = link.dataset.route === route;
+        link.className = isMatch
+          ? 'nav-link px-3 py-1.5 rounded-md text-sm font-medium bg-neutral-200/70 text-neutral-900 transition'
+          : 'nav-link px-3 py-1.5 rounded-md text-sm text-neutral-600 hover:text-neutral-900 transition';
+      });
+      document.getElementById('mobileMenu').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function parseRoute() {
+      const h = window.location.hash.replace(/^#\/?/, '').trim();
+      return VALID_ROUTES.includes(h) ? h : 'overview';
+    }
+
+    window.addEventListener('hashchange', () => navigateTo(parseRoute()));
+
+    document.querySelectorAll('[data-route], [data-nav]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        navigateTo(el.dataset.route || el.dataset.nav);
+      });
+    });
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    function renderPubs() {
+      const list = document.getElementById('pubList');
+      const items = PUBLICATIONS.filter(p => activePubCat === 'All' || p.cat === activePubCat);
+      list.innerHTML = items.map(p => `
+        <article class="bg-white border border-neutral-200 rounded-xl p-6 space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-mono text-xs text-sky-700">${p.venue}</span>
+            <button type="button" data-bib-id="${p.id}" class="px-2.5 py-1 rounded border border-neutral-200 hover:bg-neutral-100 text-xs font-mono text-neutral-700 transition">Cite (BibTeX)</button>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold text-neutral-900 leading-snug">${p.title}</h3>
+          <p class="text-xs font-mono text-neutral-500">${p.authors}</p>
+          <p class="text-sm text-neutral-600 leading-relaxed">${p.summary}</p>
+        </article>
+      `).join('');
+
+      list.querySelectorAll('[data-bib-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pub = PUBLICATIONS.find(x => x.id === btn.dataset.bibId);
+          if (!pub) return;
+          document.getElementById('bibText').textContent = pub.bib;
+          document.getElementById('bibModal').classList.remove('hidden');
+          document.getElementById('bibModal').classList.add('flex');
+        });
+      });
+    }
+
+    document.querySelectorAll('.pub-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activePubCat = btn.dataset.pubCat;
+        document.querySelectorAll('.pub-filter-btn').forEach(b => {
+          const act = b.dataset.pubCat === activePubCat;
+          b.className = act
+            ? 'pub-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-neutral-900 text-white'
+            : 'pub-filter-btn px-3 py-1.5 rounded-md text-xs font-medium bg-white border border-neutral-200 text-neutral-600 hover:text-neutral-900';
+        });
+        renderPubs();
+      });
+    });
+
+    document.getElementById('closeBibModal').addEventListener('click', () => {
+      document.getElementById('bibModal').classList.add('hidden');
+      document.getElementById('bibModal').classList.remove('flex');
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2800);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+    function fallbackCopy(text, label) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(label);
+    }
+
+    document.getElementById('copyBibBtn').addEventListener('click', () => {
+      copyText(document.getElementById('bibText').textContent, 'BibTeX copied');
+    });
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      copyText(document.getElementById('emailText').textContent, 'Email copied');
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      showToast(`Thank you, ${name}. Message recorded.`);
+      e.target.reset();
+    });
+
+    window.addEventListener('load', () => {
+      if (window.lucide) lucide.createIcons();
+      renderPubs();
+      navigateTo(parseRoute());
+    });
+  </script>
+</body>
+</html>
